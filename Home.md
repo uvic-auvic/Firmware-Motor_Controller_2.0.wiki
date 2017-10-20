@@ -2,8 +2,8 @@ Welcome to the Motor_Controller_2.0 wiki!
 
 |Command|Argument|Done?|Full Name|Function|Example|Returns|
 |---|---|---|---|---|---|---|
-MxF	0-255 (0b)	Yes	Motor x Forward	Go Forward 0-1000 on the throttle input	M5F2\n	
-MxR	0-255 (0b)	Yes	Motor x Reverse	Go Reserve 0-1000 on the throttle input	M3Rt\n	
+|MxF|0-255 (0b)|Yes|Motor x Forward|Go Forward 0-1000 on the throttle input|M5F2\n|	
+|MxR|0-255 (0b)|Yes|Motor x Reverse	Go Reserve 0-1000 on the throttle input	M3Rt\n	
 STP	N/A	No return yet	Stop All	Stop all the motors regardless of anything	STP\n	ACK\r\n
 SMx	N/A	No return yet	Stop x	Stop motor x	SM2\n	ACK\r\n
 RVx	N/A	Yes	Revolutions on motor x	Revolutions per second on motor x measured by the system	RV2\n	##\r\n
