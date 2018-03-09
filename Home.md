@@ -15,6 +15,5 @@ Welcome to the Motor_Controller_2.0 wiki!
 
 Note:
 x = Motor number (1 - 8)
-
 y = Argument (one byte)
-# = One byte
+'#' = One byte
