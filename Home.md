@@ -14,6 +14,7 @@ Welcome to the Motor_Controller_2.0 wiki!
 |TMP|N/A| No| Return Temperature| Returns the reading from the temperature sensor  |TMP| ##|
 
 Note:
+
 'x' = Motor number (1 - 8)
 
 'y' = Argument (one byte)
