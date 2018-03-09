@@ -1,6 +1,6 @@
 Welcome to the Motor_Controller_2.0 wiki!
 
-|Command|Argument|Done?|Full Name|Function|Example|Returns|
+|Command|Argument|Done?|Full Name|Function|Command Length|Example|Returns|
 |---|---|---|---|---|---|---|
 |MxFyy|00-99|No|Motor x Forward|Go Forward 0-99 on the throttle input|M5F02\n|	
 |MxR|00-99|No|Motor x Reverse|Go Reserve 0-99 on the throttle input|M3R45\n	
