@@ -1,13 +1,13 @@
 Welcome to the Motor_Controller_2.0 wiki!
 
-|Command|Argument|Done?|Full Name|Function|Command Length|Example|Returns|
+|Command|Argument|Done?|Full Name|Function|Example|Returns|
 |---|---|---|---|---|---|---|---|
 |MxFyy|00-99|No|Motor x Forward|Go Forward 0-99 on the throttle input|M5F02\n|	
-|MxR|00-99|No|Motor x Reverse|Go Reserve 0-99 on the throttle input|M3R45\n	
+|MxR|00-99|No|Motor x Reverse|Go Reserve 0-99 on the throttle input|M3R45\n|
 |STP|N/A|No return yet|Stop All|Stop all the motors regardless of anything|STP\n|ACK\r\n|
 |SMx|N/A|No return yet|Stop x|Stop motor x|SM2\n|ACK\r\n|
 |RVx|N/A|No|Revolutions on motor x|Revolutions per second on motor x measured by the system|RV2\n|##\r\n|
-| RVA | N/A | No| Revolution per second on all motors  | Revoultions per second on all motors given sequentially (same as: RV1, RV2, RV3)  | RVA\n | (##)(##)(##)\r\n |
+| RVA | N/A | No| Revolution per second on all motors  | Revoultions per second on all motors given sequentially (same as: RV1, RV2, RV3)  |RVA\n | (##)(##)(##)\r\n |
 |PWx| 0-99  | No | Pulse Width Modulate x | Set drive PWM dutycycle (Recommended to use MxF or MxR)|PW305\n|   |
 |CLx|N\A|No| Calibrate motor x |Calibrates motor driver x |CL3\n|GOOD\r\n              |
 |RID|N\A|No| Return ID | Returns the systems ID identifying what it is |RID\n|Motor Controller\r\n  |
