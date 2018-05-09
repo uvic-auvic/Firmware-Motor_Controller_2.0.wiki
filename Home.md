@@ -6,8 +6,8 @@ Welcome to the Motor_Controller_2.0 wiki!
 |MxRyy|00-99|Yes|Motor x Reverse|Go Reserve 0-99 on the throttle input|M3R45\n|
 |STP|N/A|Yes|Stop All|Stop all the motors regardless of anything|STP\n|ACK\r\n|
 |SMx|N/A|Yes|Stop x|Stop motor x|SM2\n|ACK\r\n|
-|RVx|N/A|Yes|Revolutions on motor x|Revolutions per second on motor x measured by the system|RV2\n|yyyyy\r\n|
-| RVA | N/A | No| Revolution per second on all motors  | Revoultions per second on all motors given sequentially (same as: RV1, RV2, RV3)  |RVA\n | ##############\r\n |
+|RVx|N/A|Yes|Revolutions on motor x|Revolutions per second on motor x measured by the system|RV2\n|yyyyy\r\n  y is ascii characters representing numbers|
+| RVA | N/A | No| Revolution per second on all motors  | Revoultions per second on all motors given sequentially (same as: RV1, RV2, RV3)  |RVA\n | ##############\r\n # is the number, Every two numbers correspond to one motor starting at one. |
 |PWxyy| 00-99  | No | Pulse Width Modulate x | Set drive PWM dutycycle (Recommended to use MxF or MxR)|PW305\n|   |
 |CLx|N\A|No| Calibrate motor x |Calibrates motor driver x |CL3\n|GOOD\r\n              |
 |RID|N\A|Yes| Return ID | Returns the systems ID identifying what it is |RID\n|Motor Controller\r\n  |
