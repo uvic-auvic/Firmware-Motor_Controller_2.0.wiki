@@ -4,6 +4,7 @@ Welcome to the Motor_Controller_2.0 wiki!
 |---|---|---|---|---|---|---|
 |MxFyy|00-99|Yes|Motor x Forward|Go Forward 0-99 on the throttle input|M5F02\n|	
 |MxRyy|00-99|Yes|Motor x Reverse|Go Reserve 0-99 on the throttle input|M3R45\n|
+|MSAdyydyydyydyydyydyydyydyy|00-99|Yes|All motors forward|Set all motors speed|MSAF45F12F31F32R10R15R20R25|
 |STP|N/A|Yes|Stop All|Stop all the motors regardless of anything|STP\n|ACK\r\n|
 |SMx|N/A|Yes|Stop x|Stop motor x|SM2\n|ACK\r\n|
 |RVx|N/A|Yes|Revolutions on motor x|Revolutions per second on motor x measured by the system|RV2\n|aaaaa\r\n|
@@ -18,6 +19,8 @@ Note:
 'x' = Motor number (1 - 8)
 
 'y' = Argument (one byte)
+
+'d' = Direction (F or R)
 
 '#' = One byte
 
