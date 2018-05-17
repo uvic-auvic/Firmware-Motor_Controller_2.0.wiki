@@ -1,6 +1,6 @@
 Welcome to the Motor_Controller_2.0 wiki!
 
-|Command|Argument|Done?|Full Name|Function|Example|Returns|Convert Return to Useful Value|
+|Command|Argument|Done?|Full Name|Function|Example|Returns|Return Value Description|
 |---|---|---|---|---|---|---|---|
 |MxFyy|00-99|Yes|Motor x Forward|Go Forward 0-99 on the throttle input|M5F02\n|	
 |MxRyy|00-99|Yes|Motor x Reverse|Go Reserve 0-99 on the throttle input|M3R45\n|
@@ -12,7 +12,7 @@ Welcome to the Motor_Controller_2.0 wiki!
 |PWxyy| 00-99  | No | Pulse Width Modulate x | Set drive PWM dutycycle (Recommended to use MxF or MxR)|PW305\n|   |
 |CLx|N\A|No| Calibrate motor x |Calibrates motor driver x |CL3\n|GOOD\r\n              |
 |RID|N\A|Yes| Return ID | Returns the systems ID identifying what it is |RID\n|Motor Controller\r\n  |
-|TMP|N/A| No| Return Temperature| Returns the reading from the temperature sensor  |TMP| ##|
+|TMP|N/A| No| Return Temperature| Returns the reading from the temperature sensor  |TMP| ##| temperature = -1^x15 |
 
 Note:
 
