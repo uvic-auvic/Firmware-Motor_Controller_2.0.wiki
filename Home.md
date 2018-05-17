@@ -11,7 +11,7 @@ Welcome to the Motor_Controller_2.0 wiki!
 | RVA | N/A | No| Revolution per second on all motors  | Revoultions per second on all motors given sequentially (same as: RV1, RV2, RV3)  |RVA\n | ################\r\n  Every two numbers correspond to one motor starting at 1 going to 8 in LSB first.|          RPM1 = (x<sub>0</sub> \|(x<sub>1</sub> << 8)) RPM8 = (x<sub>14</sub> \| (x<sub>15</sub> << 8)) |
 |PWxyy| 00-99  | No | Pulse Width Modulate x | Set drive PWM dutycycle (Recommended to use MxF or MxR)|PW305\n|   |  |
 |RID|N\A|Yes| Return ID | Returns the systems ID identifying what it is |RID\n|Motor Controller\r\n  |  |
-|TMP|N/A| No| Return Temperature| Returns the reading from the temperature sensor  |TMP| ## Returned bytes are LSB unsigned| temperature = (x/10) - 273.15|
+|TMP|N/A| No| Return Temperature| Returns the reading from the temperature sensor  |TMP| ## Returned bytes are LSB and unsigned| temperature = (x/10) - 273.15|
 
 Note:
 
