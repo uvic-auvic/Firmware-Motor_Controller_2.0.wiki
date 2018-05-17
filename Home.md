@@ -10,7 +10,6 @@ Welcome to the Motor_Controller_2.0 wiki!
 |RVx|N/A|Yes|Revolutions on motor x|Revolutions per second on motor x measured by the system|RV2\n|aaaaa\r\n|  |
 | RVA | N/A | No| Revolution per second on all motors  | Revoultions per second on all motors given sequentially (same as: RV1, RV2, RV3)  |RVA\n | ################\r\n Every two numbers correspond to one motor starting at 1 going to 8 in LSB first. |  |
 |PWxyy| 00-99  | No | Pulse Width Modulate x | Set drive PWM dutycycle (Recommended to use MxF or MxR)|PW305\n|   |  |
-|CLx|N\A|No| Calibrate motor x |Calibrates motor driver x |CL3\n|GOOD\r\n | |
 |RID|N\A|Yes| Return ID | Returns the systems ID identifying what it is |RID\n|Motor Controller\r\n  |  |
 |TMP|N/A| No| Return Temperature| Returns the reading from the temperature sensor  |TMP| ##| temperature = -1<sup>x<sub>15</sub></sup> * (x<sub>14</sub> -> x<sub>0</sub>)/100|
 
