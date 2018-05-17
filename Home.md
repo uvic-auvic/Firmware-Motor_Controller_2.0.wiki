@@ -21,8 +21,8 @@ Welcome to the Motor_Controller_2.0 wiki!
 |TMA|N/A| No| Get all motor temperatures | Return all motor temperatures |TMA| ################\r\n | Temperature is returned in 1/10 a degree kelvin. LSB order |  Temperature Motor 1 = ((x<sub>0</sub> \|(x<sub>1</sub> << 8))/10 - 273.15) Temperature Motor 8 = ((x<sub>14</sub> \| (x<sub>15</sub> << 8))/10 -273.15)|
 |SCH|N/A| No| Get system current, output in ascii | Return system current in human readable form |SCH| aaa.aaa | Current is returned in Amps and is already in ASCII |  |
 |SCM|N/A| No| Get system current in machine form| System current in machine format |SCM| ###\r\n | Current is returned in mA. LSB order |  |
-|WTR|N/A| Returns non correct value | Return Water Sensor| Returns the reading from water sensor  |WTR\n| ##\r\n|Returns raw ADC values between 0 to 4095|
-|WTH|N/A| Returns non correct value | Return Water Sensor in Human Readable Form| Returns the reading from water sensor in ascii  |WTH\n| aaaaa\r\n|Returns values from 0 to 4095|
+|WTR|N/A| No | Return Water Sensor| Returns the reading from water sensor  |WTR\n| ##\r\n|Returns raw ADC values between 0 to 4095|
+|WTH|N/A| No | Return Water Sensor in Human Readable Form| Returns the reading from water sensor in ascii  |WTH\n| aaaaa\r\n|Returns values from 0 to 4095|
 |PIN|N/A| No| Return Internal Pressure| Returns the reading from the internal/main housing pressure sensor  |PIN\n| ##\r\n|TBD. Expected: Pressure in psi = RETURN_VALUE * 10^(-2)|
 |PIH|N/A| No| Return Internal Pressure, output in ASCII| Returns the reading from the internal/main housing pressure sensor  |PIN\n| aa.aa\r\n|TBD. Expected: Pressure in psi = RETURN_VALUE * 10^(-2)|
 
