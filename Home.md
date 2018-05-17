@@ -16,7 +16,7 @@ Welcome to the Motor_Controller_2.0 wiki!
 |HUM|N/A| No| Return Relative Humidity| Returns the humidity reading from the temperature sensor  |HUM| # | Returned byte is LSB and unsigned. Should never be higher then 100 | RH = x|
 |HUH|N/A| No| Return Relative Humidity, output ASCII| Returns the humidity reading from the temperature sensor in ASCII |HUH| aaa | Return bytes are in ASCII| |
 |MCx|N/A| No| Motor Current x| Return motor current x |MC3| aa.aaa | Current is returned in mA and is already in ASCII |  |
-|MCA|N/A| No| Get all motor currents | Return all motor current |MCA| ################\r\n | Current is returned in mA |  |
+|MCA|N/A| No| Get all motor currents | Return all motor current |MCA| ################\r\n | Current is returned in mA |  MC1 = (x<sub>0</sub> \|(x<sub>1</sub> << 8)) MC8 = (x<sub>14</sub> \| (x<sub>15</sub> << 8))|
 
 Note:
 
