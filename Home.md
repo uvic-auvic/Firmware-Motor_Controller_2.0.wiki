@@ -19,8 +19,8 @@ Welcome to the Motor_Controller_2.0 wiki!
 |MCA|N/A| No| Get all motor currents | Return all motor current |MCA| ################\r\n | Current is returned in mA |  MC1 = (x<sub>0</sub> \|(x<sub>1</sub> << 8)) MC8 = (x<sub>14</sub> \| (x<sub>15</sub> << 8))|
 |TMx|N/A| No| Motor Current x| Return motor current x |MC3| aa.aaa | Current is returned in mA and is already in ASCII |  |
 |TMA|N/A| No| Get all motor temperatures | Return all motor temperatures |TMA| ################\r\n | Temperature is returned in 1/10 a degree kelvin. LSB order |  Temperature Motor 1 = ((x<sub>0</sub> \|(x<sub>1</sub> << 8))/10 - 273.15) Temperature Motor 8 = ((x<sub>14</sub> \| (x<sub>15</sub> << 8))/10 -273.15)|
-|SCH|N/A| No| Get all system current, output in ascii | Return system current in human readable form |SCH| aaa.aaa | Current is returned in Amps and is already in ASCII |  |
-|SCM|N/A| No| Get all motor currents | System current in machine format |SCM| ###\r\n | Current is returned in mA. LSB order |  |
+|SCH|N/A| No| Get system current, output in ascii | Return system current in human readable form |SCH| aaa.aaa | Current is returned in Amps and is already in ASCII |  |
+|SCM|N/A| No| Get system current in machine form| System current in machine format |SCM| ###\r\n | Current is returned in mA. LSB order |  |
 
 Note:
 
