@@ -12,7 +12,7 @@ Welcome to the Motor_Controller_2.0 wiki!
 |PWxyy| 00-99  | No | Pulse Width Modulate x | Set drive PWM dutycycle (Recommended to use MxF or MxR)|PW305\n|   |
 |CLx|N\A|No| Calibrate motor x |Calibrates motor driver x |CL3\n|GOOD\r\n              |
 |RID|N\A|Yes| Return ID | Returns the systems ID identifying what it is |RID\n|Motor Controller\r\n  |
-|TMP|N/A| No| Return Temperature| Returns the reading from the temperature sensor  |TMP| ##| temperature = -1^x15 |
+|TMP|N/A| No| Return Temperature| Returns the reading from the temperature sensor  |TMP| ##| temperature = -1^(x_15) x (x_14 -> x_0)/100|
 
 Note:
 
