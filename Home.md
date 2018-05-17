@@ -12,6 +12,7 @@ Welcome to the Motor_Controller_2.0 wiki!
 |PWxyy| 00-99  | No | Pulse Width Modulate x | Set drive PWM dutycycle (Recommended to use MxF or MxR)|PW305\n|   |  |
 |RID|N\A|Yes| Return ID | Returns the systems ID identifying what it is |RID\n|Motor Controller\r\n  |  |
 |TMP|N/A| No| Return Temperature| Returns the reading from the temperature sensor  |TMP| ## Returned bytes are LSB and unsigned| temperature = (x/10) - 273.15|
+|HUM|N/A| No| Return Relative Humidity| Returns the reading from the temperature sensor  |HUM| # Returned byte is LSB and unsigned. Should never be higher then 100| RH = x|
 
 Note:
 
