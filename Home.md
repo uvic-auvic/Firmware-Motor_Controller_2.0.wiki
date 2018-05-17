@@ -24,6 +24,7 @@ Welcome to the Motor_Controller_2.0 wiki!
 |WTR|N/A| Returns non correct value | Return Water Sensor| Returns the reading from water sensor  |WTR\n| ##\r\n|Returns raw ADC values between 0 to 4095|
 |WTH|N/A| Returns non correct value | Return Water Sensor in Human Readable Form| Returns the reading from water sensor in ascii  |WTH\n| aaaaa\r\n|Returns values from 0 to 4095|
 |PIN|N/A| No| Return Internal Pressure| Returns the reading from the internal/main housing pressure sensor  |PIN\n| ##\r\n|TBD. Expected: Pressure in psi = RETURN_VALUE * 10^(-2)|
+|PIH|N/A| No| Return Internal Pressure, output in ASCII| Returns the reading from the internal/main housing pressure sensor  |PIN\n| aa.aa\r\n|TBD. Expected: Pressure in psi = RETURN_VALUE * 10^(-2)|
 
 Note:
 
