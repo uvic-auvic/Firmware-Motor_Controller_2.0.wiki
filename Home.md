@@ -11,16 +11,16 @@ Welcome to the Motor_Controller_2.0 wiki!
 | RVA | N/A | Yes| Revolution per second on all motors  | Revoultions per second on all motors given sequentially (same as: RV1, RV2, RV3)  |RVA\n | ################\r\n |  Every two numbers correspond to one motor starting at 1 going to 8 in LSB first   |     RPM1 = (x<sub>0</sub> \|(x<sub>1</sub> << 8)) RPM8 = (x<sub>14</sub> \| (x<sub>15</sub> << 8)) |
 |PWxyy| 00-99  | No | Pulse Width Modulate x | Set drive PWM dutycycle (Recommended to use MxF or MxR)|PW305\n|   |  |
 |RID|N\A|Yes| Return ID | Returns the systems ID identifying what it is |RID\n|Motor Controller\r\n  |  |
-|TMP|N/A| No| Return Temperature| Returns the reading from the temperature sensor  |TMP| ## | Returned bytes are LSB and unsigned | temperature = (x/10) - 273.15|
-|TMH|N/A| No| Return Temperature, output ASCII| Returns the reading from the temperature sensor in ASCII |TMP| saaa.a | Returned bytes are in ASCII. s is either a positive or negative sign depending on temperature | |
-|HUM|N/A| No| Return Relative Humidity| Returns the humidity reading from the temperature sensor  |HUM| # | Returned byte is LSB and unsigned. Should never be higher then 100 | RH = x|
-|HUH|N/A| No| Return Relative Humidity, output ASCII| Returns the humidity reading from the temperature sensor in ASCII |HUH| aaa | Return bytes are in ASCII| |
+|TMP|N/A| No| Return Temperature| Returns the reading from the temperature sensor  |TMP\n| ## | Returned bytes are LSB and unsigned | temperature = (x/10) - 273.15|
+|TMH|N/A| No| Return Temperature, output ASCII| Returns the reading from the temperature sensor in ASCII |TMH\n| saaa.a | Returned bytes are in ASCII. s is either a positive or negative sign depending on temperature | |
+|HUM|N/A| No| Return Relative Humidity| Returns the humidity reading from the temperature sensor  |HUM\n| # | Returned byte is LSB and unsigned. Should never be higher then 100 | RH = x|
+|HUH|N/A| No| Return Relative Humidity, output ASCII| Returns the humidity reading from the temperature sensor in ASCII |HUH\n| aaa | Return bytes are in ASCII| |
 |MCx|N/A| No| Motor Current x| Return motor current x |MC3| aa.aaa | Current is returned in mA and is already in ASCII |  |
-|MCA|N/A| No| Get all motor currents | Return all motor current |MCA| ################\r\n | Current is returned in mA |  MC1 = (x<sub>0</sub> \|(x<sub>1</sub> << 8)) MC8 = (x<sub>14</sub> \| (x<sub>15</sub> << 8))|
-|TMx|N/A| No| Motor Current x| Return motor current x |MC3| aa.aaa | Current is returned in mA and is already in ASCII |  |
-|TMA|N/A| No| Get all motor temperatures | Return all motor temperatures |TMA| ################\r\n | Temperature is returned in 1/10 a degree kelvin. LSB order |  Temperature Motor 1 = ((x<sub>0</sub> \|(x<sub>1</sub> << 8))/10 - 273.15) Temperature Motor 8 = ((x<sub>14</sub> \| (x<sub>15</sub> << 8))/10 -273.15)|
-|SCH|N/A| No| Get system current, output in ascii | Return system current in human readable form |SCH| aaa.aaa | Current is returned in Amps and is already in ASCII |  |
-|SCM|N/A| No| Get system current in machine form| System current in machine format |SCM| ###\r\n | Current is returned in mA. LSB order |  |
+|MCA|N/A| No| Get all motor currents | Return all motor current |MCA\n| ################\r\n | Current is returned in mA |  MC1 = (x<sub>0</sub> \|(x<sub>1</sub> << 8)) MC8 = (x<sub>14</sub> \| (x<sub>15</sub> << 8))|
+|TMx|N/A| No| Motor Current x| Return motor current x |MC3\n| aa.aaa | Current is returned in mA and is already in ASCII |  |
+|TMA|N/A| No| Get all motor temperatures | Return all motor temperatures |TMA\n| ################\r\n | Temperature is returned in 1/10 a degree kelvin. LSB order |  Temperature Motor 1 = ((x<sub>0</sub> \|(x<sub>1</sub> << 8))/10 - 273.15) Temperature Motor 8 = ((x<sub>14</sub> \| (x<sub>15</sub> << 8))/10 -273.15)|
+|SCH|N/A| No| Get system current, output in ascii | Return system current in human readable form |SCH\n| aaa.aaa | Current is returned in Amps and is already in ASCII |  |
+|SCM|N/A| No| Get system current in machine form| System current in machine format |SCM\n| ###\r\n | Current is returned in mA. LSB order |  |
 |WTR|N/A| No | Return Water Sensor| Returns the reading from water sensor  |WTR\n| ##\r\n|Returns raw ADC values between 0 to 4095|
 |WTH|N/A| No | Return Water Sensor in Human Readable Form| Returns the reading from water sensor in ascii  |WTH\n| aaaaa\r\n|Returns values from 0 to 4095|
 |PIM|N/A| No| Return Internal Pressure| Returns the reading from the internal/main housing pressure sensor  |PIN\n| ##\r\n|TBD. Expected: Pressure in psi = RETURN_VALUE * 10^(-2)|
