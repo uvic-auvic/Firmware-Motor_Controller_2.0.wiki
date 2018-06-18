@@ -14,7 +14,7 @@ Welcome to the Motor_Controller_2.0 wiki!
 |TMP|N/A| Returns test value| Return Temperature| Returns the reading from the temperature sensor  |TMP\n| ## | Returned bytes are LSB and unsigned | temperature = (x/10) - 273.15|
 |TMH|N/A| Returns test value| Return Temperature, output ASCII| Returns the reading from the temperature sensor in ASCII |TMH\n| saaa.a | Returned bytes are in ASCII. s is either a positive or negative sign depending on temperature | |
 |HUM|N/A| Returns test value| Return Relative Humidity| Returns the humidity reading from the temperature sensor  |HUM\n| # | Returned byte is LSB and unsigned. Should never be higher then 100 | RH = x|
-|HUH|N/A| No| Return Relative Humidity, output ASCII| Returns the humidity reading from the temperature sensor in ASCII |HUH\n| aaa | Return bytes are in ASCII| |
+|HUH|N/A| Returns test value| Return Relative Humidity, output ASCII| Returns the humidity reading from the temperature sensor in ASCII |HUH\n| aaa | Return bytes are in ASCII| |
 |MCx|N/A| Yes| Motor Current x| Return motor current x |MC3| aa.aaa | Current is returned in mA and is already in ASCII |  |
 |MCA|N/A| Yes| Get all motor currents | Return all motor current |MCA\n| ################\r\n | Current is returned in mA |  MC1 = (x<sub>0</sub> \|(x<sub>1</sub> << 8)) MC8 = (x<sub>14</sub> \| (x<sub>15</sub> << 8))|
 |TMx|N/A| Yes| Motor Temperature x| Return motor temperature x |TM3\n| aaa.aaa | Current is returned in C and is already in ASCII. First character will be a plus or minus |  |
