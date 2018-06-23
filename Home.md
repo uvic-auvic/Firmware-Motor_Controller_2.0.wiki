@@ -17,6 +17,7 @@ Welcome to the Motor_Controller_2.0 wiki!
 |HUH|N/A| Returns test value| Return Relative Humidity, output ASCII| Returns the humidity reading from the temperature sensor in ASCII |HUH\n| aaa | Return bytes are in ASCII| |
 |MCx|N/A| Yes| Motor Current x| Return motor current x |MC3| aa.aaa | Current is returned in mA and is already in ASCII |  |
 |MCA|N/A| Yes| Get all motor currents | Return all motor current |MCA\n| ################\r\n | Current is returned in mA |  MC1 = (x<sub>0</sub> \|(x<sub>1</sub> << 8)) MC8 = (x<sub>14</sub> \| (x<sub>15</sub> << 8))|
+|MCS|N/A| No| Get Supply Current| Returns total current being supplied to the board| MCS\n| ###\r\n| Current is returned in mA|
 |TMx|N/A| Yes| Motor Temperature x| Return motor temperature x |TM3\n| aaa.aaa | Current is returned in C and is already in ASCII. First character will be a plus or minus |  |
 |TMA|N/A| Yes| Get all motor temperatures | Return all motor temperatures |TMA\n| ################\r\n | Temperature is returned in 1/10 a degree kelvin. LSB order |  Temperature Motor 1 = ((x<sub>0</sub> \|(x<sub>1</sub> << 8))/10 - 273.15) Temperature Motor 8 = ((x<sub>14</sub> \| (x<sub>15</sub> << 8))/10 -273.15)|
 |SCH|N/A| Returns test value| Get system current, output in ascii | Return system current in human readable form |SCH\n| aaa.aaa | Current is returned in Amps and is already in ASCII |  |
