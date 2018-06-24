@@ -9,7 +9,7 @@ Welcome to the Motor_Controller_2.0 wiki!
 |SMx|N/A|Yes|Stop x|Stop motor x|SM2\n|ACK\r\n|  |
 |RVx|N/A|Yes|Revolutions on motor x|Revolutions per second on motor x measured by the system|RV2\n|aaaaa\r\n| Number is formatted in ASCII | |
 | RVA | N/A | Yes| Revolution per second on all motors  | Revoultions per second on all motors given sequentially (same as: RV1, RV2, RV3)  |RVA\n | ################\r\n |  Every two numbers correspond to one motor starting at 1 going to 8 in LSB first   |     RPM1 = (x<sub>0</sub> \|(x<sub>1</sub> << 8)) RPM8 = (x<sub>14</sub> \| (x<sub>15</sub> << 8)) |
-|PWxyy| 00-99  | No | Pulse Width Modulate x | Set drive PWM dutycycle (Recommended to use MxF or MxR)|PW305\n|   |  |
+|PWxyyy| 000-999  | No | Pulse Width Modulate x | Set drive PWM dutycycle (Recommended to use MxF or MxR)|PW305\n|   |  |
 |RID|N\A|Yes| Return ID | Returns the systems ID identifying what it is |RID\n|Motor Controller\r\n  |  |
 |TMP|N/A| Returns test value| Return Temperature| Returns the reading from the temperature sensor  |TMP\n| ## | Returned bytes are LSB and unsigned | temperature = (x/10) - 273.15|
 |TMH|N/A| Returns test value| Return Temperature, output ASCII| Returns the reading from the temperature sensor in ASCII |TMH\n| saaa.a | Returned bytes are in ASCII. s is either a positive or negative sign depending on temperature | |
